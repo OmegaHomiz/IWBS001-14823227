@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
         <p>North Sydney Community Garden</p>
         <nav aria-label="Main navigation">
@@ -16,7 +17,22 @@
             <a href="gallery.html">Gallery</a>
         </nav>
     </header>
-    <main>
+    <main id="main-content">
+        <section class="schedule-banner" aria-labelledby="schedule-title">
+            <h2 id="schedule-title">Working Bee Timetable</h2>
+            <table>
+                <tr>
+                    <th scope="col">Day</th>
+                    <th scope="col">Time</th>
+                </tr>
+                <tr>
+                    <td>First Saturday of every month</td>
+                    <td>9:00 am to 12:00 noon</td>
+                </tr>
+            </table>
+            <p>Everyone is welcome.</p>
+        </section>
+
         <h1>About us</h1>
         <h2>Our garden</h2>
         <p>North Sydney Community Garden is run by volunteers and has about 40 members.</p>
@@ -29,7 +45,14 @@
         <p><a href="get-involved.html">Read about joining the garden</a></p>
     </main>
     <footer>
-        <p>North Sydney Community Garden</p>
+        <h2>Location and contact</h2>
+        <p><strong>Example Sydney garden:</strong> Anzac Park Community Garden</p>
+        <p>Anzac Park, corner of Ernest and Anzac Avenue, Cammeray.</p>
+        <p>North Sydney Council: <a href="tel:+61299368100">(02) 9936 8100</a> |
+            <a href="mailto:council@northsydney.nsw.gov.au">council@northsydney.nsw.gov.au</a>
+        </p>
+        <p><a href="https://www.northsydney.nsw.gov.au/homepage/43/community-gardens">See the Council's community garden information</a></p>
+        <p class="contact-note">The client garden's exact address and direct phone were not supplied. This is a real example garden and Council contact. Please check details before visiting.</p>
     </footer>
 </body>
 </html>
