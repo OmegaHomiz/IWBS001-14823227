@@ -1,27 +1,43 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    font-size: 18px;
-    line-height: 1.5;
+    font-size: 20px;
+    line-height: 1.6;
     background-color: #ffffff;
     color: #222222;
+}
+
+.skip-link {
+    position: absolute;
+    left: -10000px;
+    top: 0;
+    padding: 10px;
+    background-color: #ffffff;
+    color: #003399;
+}
+
+.skip-link:focus {
+    left: 10px;
+    z-index: 2;
 }
 
 header {
     background-color: #336633;
     color: white;
-    padding: 12px;
+    padding: 16px;
 }
 
 header p {
     margin: 0 0 8px;
-    font-size: 24px;
+    font-size: 28px;
     font-weight: bold;
 }
 
 nav a {
     color: white;
+    display: inline-block;
     margin-right: 14px;
+    padding: 6px 0;
 }
 
 nav a:hover,
@@ -30,17 +46,17 @@ nav a[aria-current="page"] {
 }
 
 main {
-    width: 760px;
+    max-width: 900px;
     margin: 20px auto;
-    padding: 0 10px;
+    padding: 0 16px;
 }
 
 h1 {
-    font-size: 30px;
+    font-size: 38px;
 }
 
 h2 {
-    font-size: 22px;
+    font-size: 28px;
 }
 
 a {
@@ -53,6 +69,22 @@ a {
     background-color: #e8f2e8;
 }
 
+.schedule-banner {
+    margin-bottom: 24px;
+    padding: 16px;
+    border: 3px solid #336633;
+    background-color: #fff3bf;
+}
+
+.schedule-banner h2 {
+    margin-top: 0;
+}
+
+.schedule-banner p:last-child {
+    margin-bottom: 0;
+    font-weight: bold;
+}
+
 table {
     width: 100%;
     border-collapse: collapse;
@@ -60,8 +92,8 @@ table {
 
 th,
 td {
-    border: 1px solid #666666;
-    padding: 8px;
+    border: 2px solid #555555;
+    padding: 12px;
     text-align: left;
 }
 
@@ -75,30 +107,60 @@ figure {
 }
 
 img {
+    max-width: 100%;
     width: 320px;
     height: auto;
     border: 1px solid #666666;
 }
 
 figcaption {
-    font-size: 16px;
+    font-size: 18px;
 }
 
 footer {
     margin-top: 30px;
     background-color: #336633;
     color: white;
-    padding: 10px;
-    text-align: center;
+    padding: 20px;
+}
+
+footer h2 {
+    margin-top: 0;
+}
+
+footer a {
+    color: white;
+}
+
+.contact-note {
+    max-width: 900px;
 }
 
 a:focus-visible {
-    outline: 2px solid #ffcc00;
+    outline: 3px solid #ffcc00;
+    outline-offset: 3px;
 }
 
 @media (max-width: 600px) {
     main {
-        width: auto;
-        margin: 15px 8px;
+        margin: 15px auto;
+        padding: 0 12px;
+    }
+
+    header p {
+        font-size: 24px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    nav a {
+        margin-right: 10px;
+    }
+
+    th,
+    td {
+        padding: 8px;
     }
 }
